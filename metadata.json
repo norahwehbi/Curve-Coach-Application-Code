@@ -1,0 +1,6 @@
+{
+  "name": "Curve Coach",
+  "description": "Interactive microeconomics practice tutor for supply and demand curves, shifts, and market equilibrium.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
